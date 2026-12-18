@@ -13,7 +13,6 @@ if hist_button:
         'Creación de un histograma para el conjunto de datos de anuncios de venta de coches')
 
     fig = px.histogram(car_data, x='odometer')
-    fig.update_layaout(title_text='Distribución del Odómetro')
 
     st.plotly_chart(fig, use_container_width=True)
 
